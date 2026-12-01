@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A letter for you</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg blur" id="bg"></div>
+<div class="veil"></div>
+
+<!-- 1. envelope -->
+<section class="stage on" id="s-env">
+  <button class="float" id="envBtn" aria-label="Open the envelope">
+    <div class="env" id="env">
+      <div class="back"></div>
+      <div class="paper"></div>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <div class="seal">♥</div>
+    </div>
+  </button>
+  <div class="shadow"></div>
+  <p class="hint">tap the envelope, lablab</p>
+</section>
+
+<!-- 2. photo -->
+<section class="stage" id="s-photo">
+  <div class="photo-top"><p class="cap">our little memory</p></div>
+  <div class="photo-bot"><p class="cap dots">your letter is coming<span>.</span><span>.</span><span>.</span></p></div>
+</section>
+
+<!-- 3. glass letter -->
+<section class="stage" id="s-letter">
+  <div class="glass">
+    <div class="scroll" id="scroll">
+      <h1 id="greet"></h1>
+      <div id="body"></div>
+      <p class="sign" id="sign"></p>
+    </div>
+    <div class="end"><button class="btn" id="seeBtn">see our photo</button></div>
+  </div>
+</section>
+
+<!-- 4. clear photo -->
+<section class="stage" id="s-clear">
+  <div class="photo-bot"><button class="btn ghost" id="backBtn">back to the letter</button></div>
+</section>
+
+<button class="pick" id="pick">add our photo</button>
+<input type="file" id="file" accept="image/*" hidden>
+
+<script src="script.js"></script>
+</body>
+</html>
